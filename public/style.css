@@ -1,0 +1,40 @@
+:root{--bg:#0f1724;--card:#0b2545;--muted:#9aa7bf;--accent:#ffb86b}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial;background:#f6f8fb;color:#0b1220;margin:0;padding:20px}
+.container{max-width:1000px;margin:0 auto}
+header{display:flex;align-items:baseline;justify-content:space-between}
+h1{margin:0}
+.subtitle{color:var(--muted);margin:0}
+.new-task{display:flex;gap:8px;margin:16px 0}
+.new-task input[type="number"]{width:80px}
+.tasks{list-style:none;padding:0;margin:0}
+.tasks li{display:flex;justify-content:space-between;padding:10px;border-bottom:1px solid #e6eef8}
+.tasks li .left{display:flex;gap:8px;align-items:center}
+.tasks li.completed{opacity:0.6;text-decoration:line-through}
+.main{display:flex;gap:20px}
+.left{flex:1}
+.right{width:320px}
+.timer-card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 20px rgba(8,12,30,0.06)}
+#timeDisplay{font-size:36px;text-align:center;margin:12px 0}
+.timer-controls button{margin-right:6px}
+.filters button{margin-right:6px}
+.mode{margin-top:10px}
+.mode.active{font-weight:700}
+footer{margin-top:20px;color:var(--muted)}
+button{cursor:pointer}
+body.dark {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+}
+
+body.dark .task-list li {
+  background-color: #2c2c2c;
+  border-color: #555;
+}
+
+body.dark input, 
+body.dark button {
+  background-color: #333;
+  color: #f5f5f5;
+  border: none;
+}

@@ -1,0 +1,61 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Focus Flow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Focus Flow</h1>
+      <p class="subtitle">Pomodoro + Task Tracker</p>
+    </header>
+
+    <section class="new-task">
+      <input id="taskInput" placeholder="Add a new task..." />
+      <input id="estimate" type="number" min="1" value="25" />
+      <button id="addBtn">Add</button>
+    </section>
+
+    <section class="main">
+      <div class="left">
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="pending">Pending</button>
+          <button data-filter="completed">Completed</button>
+        </div>
+        <ul id="tasksList" class="tasks"></ul>
+      </div>
+
+      <div class="right">
+        <div class="timer-card">
+          <h2 id="timerLabel">Focus</h2>
+          <div id="timeDisplay">25:00</div>
+          <div class="timer-controls">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+          </div>
+          <div class="mode-controls">
+            <button data-mode="focus" class="mode active">Focus</button>
+            <button data-mode="break" class="mode">Break</button>
+          </div>
+        </div>
+
+        <div class="info">
+          <p>Click a task then Start to focus on it. When completed, mark it done.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <small>Built with Node.js + Express</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
